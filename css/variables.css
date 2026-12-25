@@ -1,0 +1,29 @@
+@font-face { font-family: "Cormorant Garamond"; font-weight: 300; font-style: normal; font-display: swap; src: url("../assets/fonts/cormorant-garamond-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 300; font-style: italic; font-display: swap; src: url("../assets/fonts/cormorant-garamond-latin-300-italic.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-style: normal; font-display: swap; src: url("../assets/fonts/cormorant-garamond-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 400; font-style: italic; font-display: swap; src: url("../assets/fonts/cormorant-garamond-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 300 900; font-display: swap; src: url("../assets/fonts/figtree-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Bad Script"; font-weight: 400; font-display: swap; src: url("../assets/fonts/bad-script-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --midnight: #10182c;
+  --lavender: #77708f;
+  --silver: #d8d5e8;
+  --teal: #253d4a;
+  --lilac: #b7a6d9;
+  --starlight: #e8dcc9;
+  --ink: #0a0f1e;
+  --text: var(--silver);
+  --text-soft: #a9a5c0;
+  --line: rgb(216 213 232 / 16%);
+  --veil: rgb(16 24 44 / 78%);
+  --serif: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --hand: "Bad Script", "Snell Roundhand", "Segoe Script", cursive;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --nav-h: calc(66px + var(--safe-b));
+  --gutter: 24px;
+  --ease: cubic-bezier(0.22, 0.61, 0.24, 1);
+  --slow: 900ms;
+}

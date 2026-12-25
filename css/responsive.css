@@ -1,0 +1,38 @@
+/* Small phones and short Safari viewports */
+@media (max-height: 640px) {
+  .phase-name { font-size: 38px; }
+  .home-info { bottom: calc(var(--nav-h) + 10px); }
+  .sound-panel { gap: 6px; padding-top: 60px; }
+  .journal-moon-space { height: 150px; }
+}
+@media (max-width: 350px) {
+  :root { --gutter: 18px; }
+  .facts { gap: 18px; }
+  .day { min-height: 48px; }
+  .letter { padding: 26px 20px 30px; }
+  .timer button { width: 42px; }
+}
+/* Landscape phones: keep everything reachable */
+@media (orientation: landscape) and (max-height: 500px) {
+  :root { --nav-h: calc(52px + var(--safe-b)); }
+  .nav span { display: none; }
+  .nav a::before { top: 2px; }
+  .home-info { inset: auto auto calc(var(--nav-h) + 14px) max(var(--gutter), env(safe-area-inset-left)); width: 38%; text-align: left; }
+  .sound-panel { left: 45%; top: 0; justify-content: flex-end; padding-top: 8px; gap: 2px; background: linear-gradient(90deg, transparent, rgb(8 12 25 / 70%) 30%); }
+  .sound-title h2 { font-size: 28px; }
+  .sound-title p { margin-top: 0; }
+  .moon-ghost { top: 45%; width: 62vh; }
+}
+@media (min-width: 760px) and (min-height: 620px) {
+  .nav { background: none; bottom: 10px; }
+  .home-top { inset: 20px 24px auto; }
+  .phrase { font-size: 22px; }
+  .day { min-height: 58px; }
+  .day canvas { width: 29px; height: 29px; }
+}
+@media (hover: hover) {
+  .icon-button:hover { background: rgb(216 213 232 / 7%); }
+  .nav a:hover { color: var(--silver); }
+  .envelope:hover svg { translate: 0 -4px; }
+  .day:hover { background: rgb(216 213 232 / 6%); }
+}
